@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Marouane Bougrich — Programmatore PLC, Junior Automation Engineer. Logiche ST, TIA Portal, PROFINET, Bologna.">
+    <title>Marouane Bougrich — PLC Programmer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- SCROLL PROGRESS -->
+    <div class="scroll-progress">
+        <div class="scroll-progress-fill"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">
+            <span class="logo-dot"></span>MB
+        </a>
+        <div class="nav-links" id="nav-links">
+            <a href="#about">About</a>
+            <a href="#stack">Stack</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certs</a>
+            <a href="#education">Education</a>
+            <a href="#languages">Languages</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div class="mobile-overlay" id="mobile-overlay">
+        <button class="overlay-close" id="overlay-close" aria-label="Chiudi menu">✕</button>
+        <nav class="overlay-nav">
+            <a href="#about" class="overlay-link">About</a>
+            <a href="#stack" class="overlay-link">Stack</a>
+            <a href="#experience" class="overlay-link">Experience</a>
+            <a href="#projects" class="overlay-link">Projects</a>
+            <a href="#certifications" class="overlay-link">Certs</a>
+            <a href="#education" class="overlay-link">Education</a>
+            <a href="#languages" class="overlay-link">Languages</a>
+            <a href="#contact" class="overlay-link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+        <!-- Left: Text -->
+        <div class="hero-text">
+            <span class="badge-available">
+                <span class="badge-dot"></span>
+                AVAILABLE FOR WORK
+            </span>
+
+            <h1 class="hero-title">
+                <span id="typewriter-text"></span><span id="typewriter-cursor">|</span>
+            </h1>
+
+            <div class="hero-role">
+                <span class="role-bar"></span>
+                <span class="role-text">Programmatore PLC · Junior Automation Engineer</span>
+            </div>
+
+            <p class="hero-tagline">
+                Logiche di controllo in Structured Text.<br>
+                Commissioning a bordo macchina. 480h di esperienza reale.
+            </p>
+
+            <div class="hero-ctas">
+                <a href="assets/Marouane_Bougrich_CV.pdf" download target="_blank" class="btn-primary">Scarica CV</a>
+                <a href="#experience" class="btn-secondary">Vedi Progetti →</a>
+            </div>
+
+            <div class="hero-tech-badges">
+                <span class="tech-badge">TIA Portal V16</span>
+                <span class="tech-badge">Structured Text</span>
+                <span class="tech-badge">PROFINET</span>
+                <span class="tech-badge">SINAMICS</span>
+            </div>
+        </div>
+
+        <div class="hero-deco">
+            <svg class="pcb-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                <!-- Tracce orizzontali -->
+                <line x1="40" y1="80" x2="180" y2="80" class="pcb-trace" />
+                <line x1="220" y1="80" x2="360" y2="80" class="pcb-trace" />
+                <line x1="40" y1="160" x2="120" y2="160" class="pcb-trace" />
+                <line x1="280" y1="160" x2="360" y2="160" class="pcb-trace" />
+                <line x1="40" y1="240" x2="160" y2="240" class="pcb-trace" />
+                <line x1="240" y1="240" x2="360" y2="240" class="pcb-trace" />
+                <line x1="40" y1="320" x2="180" y2="320" class="pcb-trace" />
+                <line x1="220" y1="320" x2="360" y2="320" class="pcb-trace" />
+
+                <!-- Tracce verticali -->
+                <line x1="80" y1="40" x2="80" y2="180" class="pcb-trace" />
+                <line x1="80" y1="220" x2="80" y2="360" class="pcb-trace" />
+                <line x1="160" y1="40" x2="160" y2="120" class="pcb-trace" />
+                <line x1="160" y1="200" x2="160" y2="360" class="pcb-trace" />
+                <line x1="240" y1="40" x2="240" y2="120" class="pcb-trace" />
+                <line x1="240" y1="200" x2="240" y2="360" class="pcb-trace" />
+                <line x1="320" y1="40" x2="320" y2="180" class="pcb-trace" />
+                <line x1="320" y1="220" x2="320" y2="360" class="pcb-trace" />
+
+                <!-- Tracce diagonali raccordi -->
+                <path d="M180 80 L200 100 L200 140 L180 160" class="pcb-trace" fill="none" />
+                <path d="M220 80 L200 100" class="pcb-trace" fill="none" />
+                <path d="M160 200 L200 240 L240 200" class="pcb-trace" fill="none" />
+                <path d="M180 320 L200 300 L220 320" class="pcb-trace" fill="none" />
+
+                <!-- Nodi (pad) rossi — incroci principali -->
+                <circle cx="80" cy="80" r="5" class="pcb-node" />
+                <circle cx="160" cy="80" r="5" class="pcb-node" />
+                <circle cx="240" cy="80" r="5" class="pcb-node" />
+                <circle cx="320" cy="80" r="5" class="pcb-node" />
+                <circle cx="80" cy="160" r="5" class="pcb-node" />
+                <circle cx="320" cy="160" r="5" class="pcb-node" />
+                <circle cx="80" cy="240" r="5" class="pcb-node" />
+                <circle cx="200" cy="240" r="8" class="pcb-node-main" />
+                <circle cx="320" cy="240" r="5" class="pcb-node" />
+                <circle cx="80" cy="320" r="5" class="pcb-node" />
+                <circle cx="160" cy="320" r="5" class="pcb-node" />
+                <circle cx="240" cy="320" r="5" class="pcb-node" />
+                <circle cx="320" cy="320" r="5" class="pcb-node" />
+
+                <!-- Nodo centrale grande con cerchio di pads -->
+                <circle cx="200" cy="200" r="30" class="pcb-chip-border" />
+                <circle cx="200" cy="200" r="20" class="pcb-chip-inner" />
+                <text x="200" y="196" class="pcb-chip-text" text-anchor="middle" dominant-baseline="middle">PLC</text>
+                <text x="200" y="210" class="pcb-chip-text-small" text-anchor="middle"
+                    dominant-baseline="middle">S7</text>
+
+                <!-- Pad attorno al chip centrale -->
+                <circle cx="200" cy="165" r="4" class="pcb-pad" />
+                <circle cx="200" cy="235" r="4" class="pcb-pad" />
+                <circle cx="165" cy="200" r="4" class="pcb-pad" />
+                <circle cx="235" cy="200" r="4" class="pcb-pad" />
+                <circle cx="179" cy="179" r="3" class="pcb-pad" />
+                <circle cx="221" cy="179" r="3" class="pcb-pad" />
+                <circle cx="179" cy="221" r="3" class="pcb-pad" />
+                <circle cx="221" cy="221" r="3" class="pcb-pad" />
+
+                <!-- Nodi che lampeggiano (animati) -->
+                <circle cx="160" cy="160" r="4" class="pcb-node-blink" />
+                <circle cx="240" cy="160" r="4" class="pcb-node-blink" style="animation-delay: 0.7s" />
+                <circle cx="160" cy="240" r="4" class="pcb-node-blink" style="animation-delay: 1.4s" />
+                <circle cx="240" cy="240" r="4" class="pcb-node-blink" style="animation-delay: 0.3s" />
+
+                <!-- Linee che collegano pad chip alle tracce -->
+                <line x1="200" y1="165" x2="200" y2="160" class="pcb-trace-thin" />
+                <line x1="200" y1="235" x2="200" y2="240" class="pcb-trace-thin" />
+                <line x1="165" y1="200" x2="160" y2="200" class="pcb-trace-thin" />
+                <line x1="235" y1="200" x2="240" y2="200" class="pcb-trace-thin" />
+            </svg>
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about reveal">
+        <div class="section-inner">
+            <p class="section-label">// about_me</p>
+            <div class="about-grid">
+                <div class="about-left">
+                    <div class="about-photo">
+                        <img src="assets/photo.jpg" alt="Marouane Bougrich" onerror="this.style.display='none'">
+                    </div>
+                    <div class="about-text">
+                        <p>
+                            Sono Marouane Bougrich, tecnico meccatronico e neodiplomato ITS MAKER
+                            in Automazione e Packaging. Non mi fermo alla teoria: ho programmato
+                            logiche PLC su hardware reale, risolto problemi in fase di cablaggio
+                            e visto le macchine girare grazie al codice che ho scritto io.
+                        </p>
+                        <p>
+                            Mi muovo con curiosit&agrave; tra automazione industriale e mondo AI &mdash;
+                            strumenti che uso ogni giorno per lavorare meglio e imparare
+                            pi&ugrave; velocemente.
+                        </p>
+                        <blockquote class="about-quote">
+                            <p>&ldquo;Be water, my friend.&rdquo;</p>
+                            <cite>&mdash; Bruce Lee</cite>
+                        </blockquote>
+                        <p>
+                            Cerco un&rsquo;azienda con cui crescere davvero come programmatore.
+                            Il Taekwondo agonistico da 9 anni mi ha insegnato il resto:
+                            disciplina, gestione della pressione, obiettivi chiari.
+                        </p>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="480" data-suffix="h">0h</div>
+                        <div class="stat-label">Stage in produzione reale &mdash; Sitma Machinery SpA</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="3" data-suffix="+">0+</div>
+                        <div class="stat-label">Progetti PLC sviluppati e collaudati</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="2" data-suffix="">0</div>
+                        <div class="stat-label">Ambienti IDE padroneggiati (TIA Portal &middot; Codesys)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- TECH STACK -->
+    <section id="stack" class="stack reveal">
+        <div class="section-inner">
+            <p class="section-label">// tech_stack</p>
+            <div class="stack-grid">
+
+                <div class="stack-card" style="--delay:0ms">
+                    <div class="card-num">01</div>
+                    <div class="card-name">Siemens TIA Portal V16</div>
+                    <div class="level-bar">
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                    <div class="card-desc">Sviluppo FB/OB, debug in linea, gestione progetti</div>
+                </div>
+
+                <div class="stack-card" style="--delay:50ms">
+                    <div class="card-num">02</div>
+                    <div class="card-name">Structured Text (IEC 61131-3)</div>
+                    <div class="level-bar">
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                    <div class="card-desc">Function block, logiche sequenziali, timer, contatori</div>
+                </div>
+
+                <div class="stack-card" style="--delay:100ms">
+                    <div class="card-num">03</div>
+                    <div class="card-name">SINAMICS G115D</div>
+                    <div class="level-bar">
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb active"></span><span class="lb inactive"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                    <div class="card-desc">Parametrizzazione BICO, messa in servizio inverter</div>
+                </div>
+
+                <div class="stack-card" style="--delay:150ms">
+                    <div class="card-num">04</div>
+                    <div class="card-name">PROFINET</div>
+                    <div class="level-bar">
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb active"></span><span class="lb inactive"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                    <div class="card-desc">Configurazione rete industriale, diagnostica device</div>
+                </div>
+
+                <div class="stack-card" style="--delay:200ms">
+                    <div class="card-num">05</div>
+                    <div class="card-name">CODESYS</div>
+                    <div class="level-bar">
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb inactive"></span><span class="lb inactive"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                    <div class="card-desc">Basi IEC 61131-3, ambienti multi-target</div>
+                </div>
+
+                <div class="stack-card" style="--delay:250ms">
+                    <div class="card-num">06</div>
+                    <div class="card-name">Optix Studio HMI</div>
+                    <div class="level-bar">
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb inactive"></span><span class="lb inactive"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                    <div class="card-desc">Sviluppo pannelli HMI, migrazione interfacce</div>
+                </div>
+
+                <div class="stack-card" style="--delay:300ms">
+                    <div class="card-num">07</div>
+                    <div class="card-name">AutoCAD &amp; Schemi Elettrici</div>
+                    <div class="level-bar">
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb active"></span><span class="lb inactive"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                    <div class="card-desc">Lettura e redazione schemi elettrici industriali</div>
+                </div>
+
+                <div class="stack-card" style="--delay:350ms">
+                    <div class="card-num">08</div>
+                    <div class="card-name">Git &amp; SourceTree</div>
+                    <div class="level-bar">
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb inactive"></span><span class="lb inactive"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                    <div class="card-desc">Versionamento codice, gestione repository</div>
+                </div>
+
+                <div class="stack-card" style="--delay:400ms">
+                    <div class="card-num">09</div>
+                    <div class="card-name">Industry 4.0</div>
+                    <div class="level-bar">
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb active"></span><span class="lb inactive"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                    <div class="card-desc">IIoT, sistemi cyber-fisici, automazione avanzata</div>
+                </div>
+
+                <div class="stack-card" style="--delay:450ms">
+                    <div class="card-num">10</div>
+                    <div class="card-name">AI Tools &amp; Problem Solving</div>
+                    <div class="level-bar">
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb active"></span><span class="lb active"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                    <div class="card-desc">Uso quotidiano di AI per analisi, debug e apprendimento</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="experience reveal">
+        <div class="section-inner">
+            <p class="section-label">// experience</p>
+
+            <div class="exp-layout">
+                <!-- Tab column -->
+                <div class="exp-tabs">
+
+                    <button class="exp-tab active" data-tab="sitma">
+                        <div class="company-logo-wrap">
+                            <img src="assets/logo-sitma.png" alt="Sitma Machinery" class="company-logo"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                            <div class="company-logo-placeholder">SM</div>
+                        </div>
+                        <span class="company-name">Sitma Machinery</span>
+                    </button>
+
+                    <button class="exp-tab" data-tab="gruppo">
+                        <div class="company-logo-wrap">
+                            <img src="assets/logo-ingegneria.png" alt="Gruppo Ingegneria" class="company-logo"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                            <div class="company-logo-placeholder">GI</div>
+                        </div>
+                        <span class="company-name">Gruppo Ingegneria</span>
+                    </button>
+
+                    <button class="exp-tab" data-tab="stage">
+                        <div class="company-logo-wrap">
+                            <img src="assets/logo-varvel.png" alt="Stage Scolastico" class="company-logo"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                            <div class="company-logo-placeholder">VS</div>
+                        </div>
+                        <span class="company-name">Stage Scolastico</span>
+                    </button>
+
+                </div>
+
+                <!-- Content column -->
+                <div class="exp-content">
+                    <!-- SITMA -->
+                    <div class="exp-panel active" id="tab-sitma">
+                        <div class="exp-company">SITMA MACHINERY SPA</div>
+                        <div class="exp-period">Feb 2026 → Mag 2026</div>
+                        <div class="exp-role">Programmatore PLC — Stage ITS</div>
+                        <ul class="exp-list">
+                            <li>Progettazione Function Block per nastri trasportatori (sistema TRF)</li>
+                            <li>Debug e ottimizzazione del codice su CPU reale in linea</li>
+                            <li>Commissioning tunnel di packaging: riduzione microinterruttori, sincronizzazione
+                                fotocellule</li>
+                            <li>Configurazione inverter SINAMICS G115D tramite parametrizzazione BICO in Startdrive</li>
+                            <li>Supporto migrazione HMI verso Optix Studio</li>
+                            <li>Redazione documentazione tecnica di progetto</li>
+                        </ul>
+                        <div class="exp-badges">
+                            <span class="tech-badge">TIA Portal V16</span>
+                            <span class="tech-badge">Structured Text</span>
+                            <span class="tech-badge">SINAMICS G115D</span>
+                            <span class="tech-badge">PROFINET</span>
+                            <span class="tech-badge">Optix Studio</span>
+                        </div>
+                    </div>
+
+                    <!-- GRUPPO INGEGNERIA -->
+                    <div class="exp-panel" id="tab-gruppo">
+                        <div class="exp-company">GRUPPO INGEGNERIA</div>
+                        <div class="exp-period">Mag 2025 → Lug 2025</div>
+                        <div class="exp-role">Tecnico</div>
+                        <ul class="exp-list">
+                            <li>Collaborazione a progetti di innovazione tecnologica nel settore industriale</li>
+                            <li>Attività di programmazione, sviluppo tecnico e redazione di documentazione tecnica e
+                                perizie</li>
+                        </ul>
+                        <div class="exp-badges">
+                            <span class="tech-badge">TIA Portal</span>
+                            <span class="tech-badge">Documentazione tecnica</span>
+                        </div>
+                    </div>
+
+                    <!-- STAGE SCOLASTICO -->
+                    <div class="exp-panel" id="tab-stage">
+                        <div class="exp-company">STAGE SCOLASTICO</div>
+                        <div class="exp-period">Apr 2022 → Ott 2023</div>
+                        <div class="exp-role">Tecnico in formazione · Varvel SpA · Smartronik D.O.O. (Slovenia)</div>
+                        <ul class="exp-list">
+                            <li>Esperienza internazionale in contesti industriali diversificati</li>
+                            <li>Lettura del disegno meccanico, fondamenti di elettronica</li>
+                            <li>Assemblaggio e adattabilità in ambienti di produzione internazionali</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects reveal">
+        <div class="section-inner">
+            <p class="section-label">// projects</p>
+
+            <div class="project-card">
+                <!-- Left: text -->
+                <div class="project-text">
+                    <span class="proj-badge">ITS MAKER ACADEMY &middot; 2026</span>
+                    <h3 class="proj-title">Sistema di Controllo Qualit&agrave;</h3>
+                    <p class="proj-sub">Ispezione e scarto automatico flaconi &mdash; Linea Imbottigliamento</p>
+                    <p class="proj-desc">
+                        Modulo di ispezione Non-Contact su nastro trasportatore: rilevamento
+                        flaconi fuori quota e scarto selettivo pneumatico senza fermare la linea.
+                        Logica sviluppata su PLC Siemens S7-1500 nell&rsquo;ambito del percorso
+                        ITS MAKER Automazione e Packaging.
+                    </p>
+                    <div class="proj-role-label">RUOLO &mdash; RESPONSABILE SOFTWARE &amp; PROGRAMMAZIONE</div>
+                    <ul class="exp-list">
+                        <li>Sviluppo logica PLC in TIA Portal (Siemens S7-1500)</li>
+                        <li>Handshake robotico &mdash; gestione segnali PLC &harr; bracci robot</li>
+                        <li>Algoritmo scarto in tempo reale basato su input fotocellule</li>
+                        <li>Testing e validazione software di produzione</li>
+                    </ul>
+                    <div class="proj-badges">
+                        <span class="tech-badge">S7-1500</span>
+                        <span class="tech-badge">TIA Portal</span>
+                        <span class="tech-badge">Pneumatica</span>
+                        <span class="tech-badge">Industry 4.0</span>
+                    </div>
+                </div>
+
+                <!-- Right: media -->
+                <div class="project-media">
+                    <div class="media-placeholder" id="proj-placeholder">
+                        <div class="media-icon">&#9654;</div>
+                        <p>Video del progetto</p>
+                        <span>Aggiungi il file in assets/project-video.mp4</span>
+                    </div>
+                    <video id="proj-video" src="assets/project-video.mp4" controls poster="assets/project-thumb.jpg"
+                        style="display:none; width:100%; height:100%; object-fit:cover; border-radius:0">
+                    </video>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="certifications reveal">
+        <div class="section-inner">
+            <p class="section-label">// certifications</p>
+            <div class="cert-grid">
+
+                <!-- CETOP -->
+                <div class="cert-card edu-card">
+                    <div class="cert-image-wrap">
+                        <img src="assets/cert-cetop.jpg" alt="CETOP Certificate"
+                            onerror="this.parentElement.innerHTML='&lt;div class=&quot;cert-img-placeholder&quot;&gt;&#128196; Aggiungi immagine in assets/cert-cetop.jpg&lt;/div&gt;'">
+                    </div>
+                    <div class="cert-category">PNEUMATICA &amp; OLEOIDRAULICA</div>
+                    <div class="cert-name">CETOP Certificate</div>
+                    <p class="cert-desc">
+                        Qualifica riconosciuta a livello internazionale per professionisti
+                        nel settore della potenza fluida. Attesta competenze in Oleoidraulica
+                        e Pneumatica secondo standard tecnici europei.
+                    </p>
+                    <div class="cert-badges">
+                        <span class="tech-badge">Internazionale</span>
+                        <span class="tech-badge">Pneumatica</span>
+                        <span class="tech-badge">Oleoidraulica</span>
+                    </div>
+                </div>
+
+                <!-- LEAN BRONZE -->
+                <div class="cert-card edu-card">
+                    <div class="cert-image-wrap">
+                        <img src="assets/cert-lean.jpg" alt="Lean Bronze Certification"
+                            onerror="this.parentElement.innerHTML='&lt;div class=&quot;cert-img-placeholder&quot;&gt;&#128196; Aggiungi immagine in assets/cert-lean.jpg&lt;/div&gt;'">
+                    </div>
+                    <div class="cert-category">LEAN MANUFACTURING</div>
+                    <div class="cert-name">Lean Bronze Certification</div>
+                    <p class="cert-desc">
+                        Certificazione internazionale che attesta la conoscenza dei principi
+                        Lean a livello operativo. Competenze concrete nel miglioramento continuo
+                        e nell&rsquo;eliminazione degli sprechi in contesti produttivi.
+                    </p>
+                    <div class="cert-badges">
+                        <span class="tech-badge">Internazionale</span>
+                        <span class="tech-badge">Lean</span>
+                        <span class="tech-badge">Kaizen</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="education reveal">
+        <div class="section-inner">
+            <p class="section-label">// education</p>
+            <div class="edu-grid">
+
+                <div class="edu-card">
+                    <div class="edu-year">2024 — 2026</div>
+                    <div class="edu-title">Diploma Tecnico Superiore</div>
+                    <div class="edu-sub">Automazione e Packaging</div>
+                    <div class="edu-inst">Fondazione ITS MAKER ACADEMY, Bologna</div>
+                    <div class="edu-badge-wrap">
+                        <span class="badge-eqf" title="Equivalente europeo a un Bachelor professionale">5° Livello
+                            EQF</span>
+                    </div>
+                    <p class="edu-desc">Percorso biennale post-diploma ad alta specializzazione tecnica: PLC, sistemi di
+                        automazione, packaging industriale, Industry 4.0.</p>
+                </div>
+
+                <div class="edu-card">
+                    <div class="edu-year">2019 — 2024</div>
+                    <div class="edu-title">Diploma Tecnico</div>
+                    <div class="edu-sub">Meccatronica</div>
+                    <div class="edu-inst">Istituto Primo Levi, Vignola</div>
+                    <p class="edu-desc">Base tecnica in elettrotecnica, meccanica, disegno tecnico e fondamenti di
+                        automazione industriale.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section id="languages" class="languages reveal">
+        <div class="section-inner">
+            <p class="section-label">// languages</p>
+            <div class="lang-grid">
+
+                <div class="lang-card edu-card">
+                    <div class="lang-flag">🇲🇦</div>
+                    <div class="lang-name">Arabo</div>
+                    <div class="lang-level">Madrelingua</div>
+                    <div class="level-bar" style="margin-top:16px">
+                        <span class="lb active"></span>
+                        <span class="lb active"></span>
+                        <span class="lb active"></span>
+                        <span class="lb active"></span>
+                        <span class="lb active"></span>
+                    </div>
+                </div>
+
+                <div class="lang-card edu-card">
+                    <div class="lang-flag">🇮🇹</div>
+                    <div class="lang-name">Italiano</div>
+                    <div class="lang-level">C1 — Avanzato</div>
+                    <div class="level-bar" style="margin-top:16px">
+                        <span class="lb active"></span>
+                        <span class="lb active"></span>
+                        <span class="lb active"></span>
+                        <span class="lb active"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                </div>
+
+                <div class="lang-card edu-card">
+                    <div class="lang-flag">🇬🇧</div>
+                    <div class="lang-name">Inglese</div>
+                    <div class="lang-level">B1 — In miglioramento</div>
+                    <div class="level-bar" style="margin-top:16px">
+                        <span class="lb active"></span>
+                        <span class="lb active"></span>
+                        <span class="lb active"></span>
+                        <span class="lb inactive"></span>
+                        <span class="lb inactive"></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact reveal">
+        <div class="contact-inner">
+            <p class="section-label" style="text-align:center">// contact</p>
+            <h2 class="contact-headline">Aperto a nuove opportunità.</h2>
+            <p class="contact-sub">Cerco il mio primo ruolo full-time come Programmatore PLC o Junior Automation
+                Engineer in un ambiente industriale strutturato. Disponibile per colloqui, anche tecnici.</p>
+            <div class="contact-info">
+                <span class="copyable" data-copy="marouanebougrich@gmail.com">📧 marouanebougrich@gmail.com</span>
+                <span class="copyable" data-copy="+39 345 057 8305">📞 +39 345 057 8305</span>
+                <div>📍 Bologna, Italia — disponibile anche per trasferte</div>
+            </div>
+            <div class="contact-ctas">
+                <a href="https://www.linkedin.com/in/marouane-bougrich-programmatore-plc" target="_blank" rel="noopener noreferrer"
+                    class="btn-outline-white">LinkedIn →</a>
+                <a href="assets/Marouane_Bougrich_CV.pdf" download target="_blank" class="btn-primary">Scarica CV →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-left">© 2026 Marouane Bougrich</div>
+        <div class="footer-right"><span class="blink-dot">●</span> PORTFOLIO_END | STATUS: READY_FOR_HIRE</div>
+    </footer>
+
+    <div id="lightbox" class="lightbox-overlay" style="display:none">
+        <button class="lightbox-close" id="lightbox-close">✕</button>
+        <img id="lightbox-img" src="" alt="Certificazione">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
